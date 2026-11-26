@@ -10,7 +10,10 @@ do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=SEDHERE
+device.name1=RMX3371
+device.name2=RE54E4L1
+device.name3=RMX3370
+device.name4=RE879AL1
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
@@ -25,8 +28,8 @@ set_perm_recursive 0 0 750 750 $RAMDISK/init* $RAMDISK/sbin;
 } # end attributes
 
 # boot shell variables
-BLOCK=/dev/block/by-name/boot;
-IS_SLOT_DEVICE=0;
+BLOCK=/dev/block/bootdevice/by-name/boot;
+IS_SLOT_DEVICE=auto;
 RAMDISK_COMPRESSION=auto;
 PATCH_VBMETA_FLAG=auto;
 
